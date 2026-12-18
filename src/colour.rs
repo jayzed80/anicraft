@@ -806,7 +806,7 @@ mod tests {
         (popup, hex.unwrap_or_default())
     }
 
-    /// #224: Enter in the hex field confirms the field only. A plug-in dialog around the picker
+    /// #201: Enter in the hex field confirms the field only. A plug-in dialog around the picker
     /// must not also take it as "apply" and run the plug-in before its other values are set.
     #[test]
     fn enter_in_the_hex_field_is_not_the_dialogs_enter() {
@@ -830,7 +830,7 @@ mod tests {
         assert!(enter, "with the field left, Enter applies the dialog again");
     }
 
-    /// #224: a translucent colour shows as its own (unmultiplied) `#rrggbbaa`, and confirming
+    /// #201: a translucent colour shows as its own (unmultiplied) `#rrggbbaa`, and confirming
     /// or leaving the field without typing keeps it exactly, however often.
     #[test]
     fn a_translucent_colour_round_trips_through_the_hex_field() {
